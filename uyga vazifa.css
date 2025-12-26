@@ -1,0 +1,64 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: #f0f0f0;
+    margin: 0;
+}
+
+.grid-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: repeat(2, 200px);
+    gap: 15px; 
+    width: 90%;
+    max-width: 1000px;
+    background-color: white;
+    padding: 15px;
+}
+
+/* Umumiy blok stili */
+.grid-item {
+    background-color: #f1f3f9;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 4px;
+    color: #e5e2e2;
+    font-size: 24px;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+    
+
+.item-1 {
+    /* Birinchi blok: 1-ustundan boshlab 1 ta ustun, lekin 2 ta qatorни egallaydi */
+    grid-row: span 2;
+    background-color: red;
+}
+
+.item-2 {
+    /* Ikkinchi blok: Oddiy 1x1 joy */
+    grid-column: 2 / 3;
+    background-color: blue;
+}
+
+.item-3 {
+    /* Uchinchi blok: 3-ustundan boshlab 2 ta ustunни egallaydi */
+    grid-column: span 2;
+    background-color: black;
+}
+
+.item-4 {
+    /* To'rtinchi blok: 2-ustundan boshlab 2 ta ustunни egallaydi */
+    grid-column: span 2;
+    background-color: yellow;
+}
+
+.item-5 {
+    /* Beshinchi blok: Oxirgi ustun va pastki qatorda */
+    grid-column: 4 / 5;
+    background-color: green;
+}
